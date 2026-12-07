@@ -1,18 +1,18 @@
 {
-  "versionCode": 160,
-  "versionName": "3.23.42",
-  "releaseNotes": "Adds remote proxy rotation, improves media downloading, and fixes server-message display/formatting and general stability.",
-  "releaseUrl": "https://github.com/REESETUNNEL/REESE-TUNNEL/releases/tag/v3.23.42",
+  "versionCode": 161,
+  "versionName": "3.23.43",
+  "releaseNotes": "Fixes protected config imports falsely rejected as APK damaged by correcting the native integrity DEX pin. Confirmed working by maintainer testing.",
+  "releaseUrl": "https://github.com/REESETUNNEL/REESE-TUNNEL/releases/tag/v3.23.43",
   "downloads": {
     "arm64-v8a": {
-      "url": "https://github.com/REESETUNNEL/REESE-TUNNEL/releases/download/v3.23.42/ReeseTunnel-3.23.42-arm64-v8a.apk",
-      "sha256": "94b7362421ae307115b6239979eac2f752d1e68df73f8534f8c0efd736621da6",
-      "sizeBytes": 40541182
+      "url": "https://github.com/REESETUNNEL/REESE-TUNNEL/releases/download/v3.23.43/ReeseTunnel-3.23.43-arm64-v8a.apk",
+      "sha256": "df2dce5fca21486f8fc2fa5e5ab505e80430ee9581ff093b2fe7cd748b0d81f0",
+      "sizeBytes": 40541186
     },
     "armeabi-v7a": {
-      "url": "https://github.com/REESETUNNEL/REESE-TUNNEL/releases/download/v3.23.42/ReeseTunnel-3.23.42-armeabi-v7a.apk",
-      "sha256": "5821f0ebb2341585a4952074eff92dcba6fddebbdb017d2445a59270513c1b26",
-      "sizeBytes": 40995440
+      "url": "https://github.com/REESETUNNEL/REESE-TUNNEL/releases/download/v3.23.43/ReeseTunnel-3.23.43-armeabi-v7a.apk",
+      "sha256": "610740a3e18d2dd481d9e434660ae8c3e7d79d984f2d9a4cdfc62c0ab6fdce9b",
+      "sizeBytes": 40995444
     }
   }
 }
